@@ -59,6 +59,11 @@ ul.dot{list-style:none;padding:0;margin:0}ul.dot li{position:relative;padding:3p
 .road{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px}
 .road .card{position:relative}.road .card small{font:700 12px var(--mono);color:var(--mut)}.road .card b{display:block;font-size:16px;margin:4px 0}.road .card span{font-size:13.5px;color:var(--ink2)}
 .road .now{border-color:var(--red);box-shadow:0 0 0 3px var(--red2)}.road .now::after{content:"heute";position:absolute;top:14px;right:14px;font:700 10.5px var(--mono);color:#fff;background:var(--red);border-radius:6px;padding:2px 7px}
+.tools4{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
+.tool{background:#fff;border:1px solid var(--line);border-radius:10px;padding:0}.tool summary{display:flex;align-items:center;gap:9px;padding:9px 12px;font-weight:600;font-size:13.5px;cursor:pointer;list-style:none}.tool summary::-webkit-details-marker{display:none}
+.tool summary svg{width:26px;height:26px;padding:5px;border-radius:7px;background:var(--gry2);color:var(--ink);flex:none}.tool summary::after{content:"";margin-left:auto;width:7px;height:7px;border-right:1.5px solid var(--mut);border-bottom:1.5px solid var(--mut);transform:rotate(45deg);transition:transform .15s}.tool[open] summary::after{transform:rotate(-135deg)}
+.tool p{margin:0;padding:0 12px 11px 47px;font-size:13.5px;color:var(--ink2)}
+@media (max-width:980px){.tools4{grid-template-columns:repeat(2,1fr)}}@media (max-width:600px){.tools4{grid-template-columns:1fr}}
 /* Technik */
 .arch{display:grid;grid-template-columns:1.25fr .9fr 1fr;gap:14px;align-items:stretch}
 .arch .col>small{display:block;font:700 11px var(--mono);letter-spacing:.1em;color:var(--mut);margin-bottom:8px}
